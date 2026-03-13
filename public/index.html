@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Trainer Manager</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <p class="eyebrow">AI Personal Trainer Manager</p>
+        <h1>Match trainers, build schedules, and price sessions by demand.</h1>
+        <p class="hero-copy">
+          ManagerAgent coordinates trainer matching, workout scheduling, and
+          dynamic pricing so you can inspect every recommendation from one
+          dashboard.
+        </p>
+      </section>
+
+      <section class="control-panel">
+        <div>
+          <label for="clientSelect">Client scenario</label>
+          <select id="clientSelect"></select>
+        </div>
+        <button id="runButton">Run AI manager</button>
+      </section>
+
+      <section class="results-grid">
+        <article class="card summary-card">
+          <h2>ManagerAgent</h2>
+          <p id="managerSummary">Choose a client to generate a plan.</p>
+        </article>
+
+        <article class="card">
+          <h2>MatchingAgent</h2>
+          <div id="matchContent" class="stack"></div>
+        </article>
+
+        <article class="card">
+          <h2>ScheduleAgent</h2>
+          <div id="scheduleContent" class="stack"></div>
+        </article>
+
+        <article class="card">
+          <h2>PricingAgent</h2>
+          <div id="pricingContent" class="stack"></div>
+        </article>
+      </section>
+
+      <section class="card data-strip">
+        <div>
+          <h2>Available Trainers</h2>
+          <div id="trainersContent" class="trainer-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js" defer></script>
+  </body>
+  </html>

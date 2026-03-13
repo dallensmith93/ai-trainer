@@ -1,0 +1,35 @@
+[
+  {
+    "id": "client-jordan",
+    "name": "Jordan Miles",
+    "goal": "weight_loss",
+    "experienceLevel": "beginner",
+    "preferences": ["supportive", "structured"],
+    "availability": ["Monday", "Wednesday", "Friday", "Saturday"],
+    "budget": { "maxPrice": 110 },
+    "intensityPreference": 5,
+    "membershipTier": "standard"
+  },
+  {
+    "id": "client-riley",
+    "name": "Riley Ortiz",
+    "goal": "strength",
+    "experienceLevel": "intermediate",
+    "preferences": ["intense", "data_driven"],
+    "availability": ["Tuesday", "Thursday", "Friday", "Saturday"],
+    "budget": { "maxPrice": 140 },
+    "intensityPreference": 8,
+    "membershipTier": "premium"
+  },
+  {
+    "id": "client-samara",
+    "name": "Samara Lee",
+    "goal": "mobility",
+    "experienceLevel": "beginner",
+    "preferences": ["mindful", "supportive"],
+    "availability": ["Monday", "Tuesday", "Thursday", "Sunday"],
+    "budget": { "maxPrice": 115 },
+    "intensityPreference": 3,
+    "membershipTier": "premium"
+  }
+]

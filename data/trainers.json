@@ -1,0 +1,50 @@
+[
+  {
+    "id": "trainer-ava",
+    "name": "Ava Brooks",
+    "specialties": ["weight_loss", "mobility"],
+    "trainingStyles": ["supportive", "structured"],
+    "levels": ["beginner", "intermediate"],
+    "availability": ["Monday", "Wednesday", "Friday", "Saturday"],
+    "basePrice": 90,
+    "intensity": 5,
+    "bookedSessionsThisWeek": 18,
+    "weeklyCapacity": 22
+  },
+  {
+    "id": "trainer-marcus",
+    "name": "Marcus Reed",
+    "specialties": ["strength", "athletic_performance"],
+    "trainingStyles": ["intense", "data_driven"],
+    "levels": ["intermediate", "advanced"],
+    "availability": ["Tuesday", "Thursday", "Friday", "Saturday"],
+    "basePrice": 120,
+    "intensity": 8,
+    "bookedSessionsThisWeek": 13,
+    "weeklyCapacity": 24
+  },
+  {
+    "id": "trainer-lina",
+    "name": "Lina Chen",
+    "specialties": ["mobility", "strength"],
+    "trainingStyles": ["mindful", "supportive"],
+    "levels": ["beginner", "intermediate", "advanced"],
+    "availability": ["Monday", "Tuesday", "Thursday", "Sunday"],
+    "basePrice": 105,
+    "intensity": 4,
+    "bookedSessionsThisWeek": 20,
+    "weeklyCapacity": 24
+  },
+  {
+    "id": "trainer-devon",
+    "name": "Devon Patel",
+    "specialties": ["weight_loss", "athletic_performance"],
+    "trainingStyles": ["structured", "data_driven"],
+    "levels": ["beginner", "intermediate"],
+    "availability": ["Wednesday", "Thursday", "Saturday", "Sunday"],
+    "basePrice": 98,
+    "intensity": 6,
+    "bookedSessionsThisWeek": 10,
+    "weeklyCapacity": 20
+  }
+]

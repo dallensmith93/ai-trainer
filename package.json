@@ -1,0 +1,9 @@
+{
+  "name": "ai-trainer-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI personal trainer manager demo",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
